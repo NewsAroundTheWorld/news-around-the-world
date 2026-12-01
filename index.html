@@ -315,8 +315,19 @@ background:linear-gradient(135deg,rgba(255,255,255,.98) 0%,rgba(255,255,255,.28)
 /* v11: плашка с логотипом всегда 16:9 (как сами картинки 512x288) - одинаковый размер во всех разделах, без обрезки */
 @media (min-width:701px){.grid .tw .t>.publication-mark{flex:0 0 auto;height:auto;aspect-ratio:16/9;min-height:0}}
 </style>
-<script>try{var m=new URLSearchParams(location.search).get('theme')||localStorage.getItem('natw:theme');if(m==='dark'||m==='light')document.documentElement.dataset.theme=m}catch(e){}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-9K802HMX9Q"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-9K802HMX9Q");</script>
+<script>try{var m=new URLSearchParams(location.search).get('theme')||localStorage.getItem('natw:theme');if(m==='dark'||m==='light')document.documentElement.dataset.theme=m}catch(e){}</script>
+
+<style id="cs-style">
+#cs-bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2147483000;max-width:720px;margin:0 auto;padding:14px 16px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.18);font-size:14px;line-height:1.45;display:none}
+#cs-bar.on{display:block}
+#cs-bar p{margin:0 0 12px}
+#cs-bar .cs-b{display:flex;gap:10px;flex-wrap:wrap}
+#cs-bar button,.cs-lnk{font:inherit;cursor:pointer}
+#cs-bar button{min-height:40px;padding:8px 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+#cs-bar button:hover{border-color:var(--acc)}
+#cs-bar button:focus-visible,.cs-lnk:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.cs-lnk{background:none;border:0;padding:0;color:var(--acc);text-decoration:underline;font-size:inherit}
+</style>
 </head>
 <body>
 <div class="hero"><div class="wrap">
@@ -1052,6 +1063,57 @@ function fixbar(){tk=false;const s=slot.getBoundingClientRect().bottom<0;if(s!==
 addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(fixbar)}},{passive:true});addEventListener('resize',fixbar);
 const up=()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});tp.onclick=up;$('.sb-logo').onclick=up;fixbar()}
 
+</script>
+<script>
+(function(){
+var ID='G-9K802HMX9Q',KEY='natw:consent',S={"ru": {"t": "Мы используем cookie Google Analytics, чтобы считать посещения и улучшать сайт. Они включаются только с вашего согласия.", "a": "Принять", "d": "Отклонить", "s": "Настройки cookie"}, "en": {"t": "We use Google Analytics cookies to count visits and improve the site. They are turned on only if you agree.", "a": "Accept", "d": "Decline", "s": "Cookie settings"}, "zh": {"t": "我们使用 Google Analytics 的 Cookie 统计访问量并改进网站，仅在您同意后才会启用。", "a": "接受", "d": "拒绝", "s": "Cookie 设置"}, "hi": {"t": "हम विज़िट गिनने और साइट को बेहतर बनाने के लिए Google Analytics कुकीज़ का उपयोग करते हैं। ये केवल आपकी सहमति के बाद ही सक्रिय होती हैं।", "a": "स्वीकार करें", "d": "अस्वीकार करें", "s": "कुकी सेटिंग्स"}, "es": {"t": "Usamos cookies de Google Analytics para contar las visitas y mejorar el sitio. Solo se activan si usted lo acepta.", "a": "Aceptar", "d": "Rechazar", "s": "Configuración de cookies"}, "fr": {"t": "Nous utilisons les cookies de Google Analytics pour mesurer la fréquentation et améliorer le site. Ils ne sont activés qu’avec votre accord.", "a": "Accepter", "d": "Refuser", "s": "Paramètres des cookies"}, "ar": {"t": "نستخدم ملفات تعريف الارتباط الخاصة بـ Google Analytics لإحصاء الزيارات وتحسين الموقع. لا تُفعَّل إلا بموافقتك.", "a": "قبول", "d": "رفض", "s": "إعدادات ملفات تعريف الارتباط"}, "bn": {"t": "আমরা ভিজিট গণনা ও সাইট উন্নত করতে Google Analytics কুকি ব্যবহার করি। আপনি সম্মতি দিলেই এগুলো চালু হয়।", "a": "গ্রহণ করুন", "d": "প্রত্যাখ্যান করুন", "s": "কুকি সেটিংস"}, "pt": {"t": "Usamos cookies do Google Analytics para contar visitas e melhorar o site. Só são ativados com a sua autorização.", "a": "Aceitar", "d": "Recusar", "s": "Definições de cookies"}, "ur": {"t": "ہم وزٹ گننے اور سائٹ بہتر بنانے کے لیے Google Analytics کی کوکیز استعمال کرتے ہیں۔ یہ صرف آپ کی رضامندی کے بعد فعال ہوتی ہیں۔", "a": "قبول کریں", "d": "مسترد کریں", "s": "کوکی کی ترتیبات"}, "id": {"t": "Kami menggunakan cookie Google Analytics untuk menghitung kunjungan dan meningkatkan situs. Cookie hanya aktif jika Anda setuju.", "a": "Terima", "d": "Tolak", "s": "Pengaturan cookie"}, "de": {"t": "Wir verwenden Google-Analytics-Cookies, um Besuche zu zählen und die Seite zu verbessern. Sie werden nur mit Ihrer Einwilligung aktiviert.", "a": "Akzeptieren", "d": "Ablehnen", "s": "Cookie-Einstellungen"}},loaded=false;
+function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+function put(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+function lg(){var l=(document.documentElement.lang||'en').slice(0,2).toLowerCase();return S[l]?l:'en'}
+function load(){
+  if(loaded)return;loaded=true;window['ga-disable-'+ID]=false;
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+  gtag('js',new Date());gtag('config',ID);
+  var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);
+}
+function clear(){
+  window['ga-disable-'+ID]=true;
+  document.cookie.split(';').forEach(function(c){
+    var n=c.split('=')[0].trim();
+    if(n.indexOf('_ga')===0){['','; domain='+location.hostname,'; domain=.'+location.hostname].forEach(function(d){document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/'+d})}
+  });
+}
+var bar=document.createElement('div');bar.id='cs-bar';bar.setAttribute('role','region');
+bar.innerHTML='<p></p><div class="cs-b"><button type="button" data-v="granted"></button><button type="button" data-v="denied"></button></div>';
+document.body.appendChild(bar);
+function txt(){
+  var t=S[lg()],rtl=(lg()==='ar'||lg()==='ur');
+  bar.dir=rtl?'rtl':'ltr';bar.setAttribute('aria-label',t.s);
+  bar.querySelector('p').textContent=t.t;
+  bar.querySelector('[data-v=granted]').textContent=t.a;
+  bar.querySelector('[data-v=denied]').textContent=t.d;
+  var o=document.getElementById('cs-open');if(o)o.textContent=t.s;
+}
+function show(){txt();bar.classList.add('on')}
+function hide(){bar.classList.remove('on')}
+bar.addEventListener('click',function(e){
+  var b=e.target.closest('button[data-v]');if(!b)return;
+  var v=b.getAttribute('data-v');put(v);hide();
+  if(v==='granted')load();else clear();
+});
+function link(){
+  var ft=document.getElementById('ft');if(!ft||document.getElementById('cs-open'))return;
+  var p=document.createElement('p');p.style.margin='10px 0 0';
+  var b=document.createElement('button');b.type='button';b.id='cs-open';b.className='cs-lnk';b.textContent=S[lg()].s;
+  b.addEventListener('click',show);p.appendChild(b);ft.appendChild(p);
+}
+var ft=document.getElementById('ft');
+if(ft)new MutationObserver(link).observe(ft,{childList:true});
+new MutationObserver(txt).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+link();txt();
+var c=get();
+if(c==='granted')load();else if(c!=='denied')show();
+})();
 </script>
 </body>
 </html>
