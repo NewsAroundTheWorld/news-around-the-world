@@ -328,6 +328,79 @@ background:linear-gradient(135deg,rgba(255,255,255,.98) 0%,rgba(255,255,255,.28)
 #cs-bar button:focus-visible,.cs-lnk:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .cs-lnk{background:none;border:0;padding:0;color:var(--acc);text-decoration:underline;font-size:inherit}
 </style>
+<style id="v12">
+/* ===== v12: мобильные улучшения ===== */
+.fb,.fbrk,.vt,#qj,#qjs{display:none}
+@media (max-width:700px){
+/* 1. компактная шапка */
+.hero header{padding:10px 0 4px;gap:6px}
+.hero .hd{gap:10px}
+.hero .logo{width:40px}
+.hero h1{font-size:1.35rem}
+.hero .sub{-webkit-line-clamp:1;font-size:12px}
+.hs{gap:8px;padding-bottom:10px}
+/* 2. поиск + кнопка «Фильтры», остальное фильтры раскрываются */
+.hq{flex-wrap:wrap;gap:8px}
+.hs .hq #q,.sbar .hq #q{flex:1 1 0;min-width:0;max-width:none;width:auto}
+.fb{display:inline-flex;order:1;flex:none;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.95);color:#121A2B;font:600 14px var(--b);cursor:pointer}
+.sbar .fb{height:36px}
+.fb b{min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--acc,#2744D8);color:#fff;font:700 11px/18px var(--b);text-align:center}
+.fb[aria-expanded="true"]{background:#fff;box-shadow:0 0 0 2px var(--acc,#2744D8) inset}
+.fbrk{order:2;flex:0 0 100%;height:0}
+.hq select{order:3}
+html:not(.fo) .hq select,html:not(.fo) .fbrk,html:not(.fo) .hero #ch{display:none}
+html.fo .fbrk{display:block}
+/* 3. переключатель «плитки / список» */
+.vt{display:inline-flex;align-items:center;gap:6px;margin-inline-start:auto;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:5px 12px;font:600 13px var(--b);cursor:pointer}
+.info{align-items:center;flex-wrap:wrap}
+/* 4. ленты по регионам на главной */
+#out section.hz .grid{display:flex;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-inline:14px;margin:0 -14px;padding:2px 14px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#out section.hz .grid::-webkit-scrollbar{display:none}
+#out section.hz .tw{flex:0 0 calc((100vw - 28px - 16px)/3.5);width:calc((100vw - 28px - 16px)/3.5);max-width:calc((100vw - 28px - 16px)/3.5);min-width:0;scroll-snap-align:start}
+#out section.hz .tw .t,#out section.hz .tw .t>span:last-child{min-width:0;max-width:100%}
+#out section.hz .sh{margin:14px 0 6px}
+/* список (вертикальные разделы) */
+html.vl #out section:not(.hz) .grid{grid-template-columns:1fr;gap:6px}
+html.vl #out section:not(.hz) .grid .tw .t{flex-direction:row;align-items:center;gap:12px;padding:6px 8px;padding-inline-end:44px;text-align:start;border-radius:14px;min-height:0}
+html.vl #out section:not(.hz) .grid .tw .t>.m,html.vl #out section:not(.hz) .grid .tw .t>.publication-mark{flex:none;width:80px;height:auto;aspect-ratio:16/9;border-radius:8px;font-size:1.1rem}
+html.vl #out section:not(.hz) .grid .tw .t:has(.publication-mark){gap:12px}
+html.vl #out section:not(.hz) .grid .tw .t>span:last-child{flex:1 1 auto;min-width:0;align-items:flex-start}
+html.vl #out section:not(.hz) .grid .tw .t .nw{justify-content:flex-start}
+html.vl #out section:not(.hz) .grid .tw .t .n{text-align:start;font-size:14px;padding:0}
+html.vl #out section:not(.hz) .grid .tw .t .c{text-align:start;padding:0}
+html.vl #out section:not(.hz) .grid .tw .t .lg{top:auto;bottom:6px;left:auto;right:auto;inset-inline-end:12px}
+html.vl #out section:not(.hz) .fv{top:50%;transform:translateY(-50%);right:auto;left:auto;inset-inline-end:8px}
+/* 5. быстрый переход */
+#out section,#out .tw{scroll-margin-top:76px}
+.tw.qjh .t{outline:3px solid var(--acc);outline-offset:2px}
+#qj{display:inline-flex;position:fixed;left:max(14px,env(safe-area-inset-left));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:21;height:44px;padding:0 16px 0 12px;gap:8px;align-items:center;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 14px var(--b);box-shadow:0 6px 20px rgba(0,0,0,.22);cursor:pointer}
+#qj svg{width:18px;height:18px}
+[dir=rtl] #qj{left:auto;right:max(14px,env(safe-area-inset-right))}
+body:has(#cs-bar.on) #qj,body:has(#cs-bar.on) .totop{bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+#qjs{position:fixed;inset:0;z-index:2147483100}
+#qjs.on{display:block}
+html.qjo{overflow:hidden}
+#qjs .bk{position:absolute;inset:0;background:rgba(5,10,20,.55)}
+#qjs .pn{position:absolute;left:0;right:0;bottom:0;max-height:80vh;overflow:auto;background:var(--panel);color:var(--ink);border-radius:20px 20px 0 0;padding:14px 14px calc(18px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.35)}
+#qjs .qh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font:800 1.15rem var(--d)}
+#qjs .qx{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
+#qjs .qc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+#qjs .ql{display:flex;gap:6px;overflow-x:auto;margin:0 -14px 12px;padding:0 14px;scrollbar-width:none}
+#qjs .ql::-webkit-scrollbar{display:none}
+#qjs .ql .qb{flex:none;min-width:36px;text-align:center}
+#qjs .qb{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:7px 12px;font:600 14px var(--b);cursor:pointer}
+#qjs .qb small{color:var(--mute);font-weight:400}
+#qjs .qb.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* 6. тонкий баннер cookies */
+#cs-bar{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));padding:8px 10px;border-radius:12px;font-size:12px;line-height:1.35;align-items:center;gap:10px}
+#cs-bar.on{display:flex}
+#cs-bar p{margin:0;flex:1 1 auto}
+#cs-bar .cs-b{flex:none;flex-direction:column;flex-wrap:nowrap;gap:6px}
+#cs-bar button{min-height:32px;padding:3px 12px;font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){#out section.hz .grid{scroll-behavior:auto}}
+</style>
+
 </head>
 <body>
 <div class="hero"><div class="wrap">
@@ -336,7 +409,7 @@ background:linear-gradient(135deg,rgba(255,255,255,.98) 0%,rgba(255,255,255,.28)
 </div></div>
 <div class="sbar" id="sbar"><div class="wrap"><button class="sb-logo" type="button"></button></div></div>
 <button class="totop" id="totop" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<main class="wrap"><div class="info"><span id="cnt"></span><span><button class="rs" id="clr" type="button" hidden>Очистить историю</button><button class="rs" id="rs" type="button" hidden>Сбросить фильтры</button></span></div><div id="out"></div>
+<main class="wrap"><div class="info"><span id="cnt"></span><span><button class="rs" id="clr" type="button" hidden>Очистить историю</button><button class="rs" id="rs" type="button" hidden>Сбросить фильтры</button></span><button class="vt" id="vt" type="button"></button></div><div id="out"></div>
 <noscript>
 <section aria-label="Catalog of news outlets">
 <h2>Catalog of news outlets</h2>
@@ -956,10 +1029,13 @@ const s=p.toString();return location.href.split(/[?#]/)[0]+(s?'?'+s:'')}
 function sync(){try{history.replaceState(null,'',buildURL(false))}catch(e){}}
 
 const MORE={ru:['Показать все','Свернуть'],en:['Show all','Show less'],zh:['显示全部','收起'],hi:['सभी दिखाएँ','कम दिखाएँ'],es:['Ver todos','Ver menos'],fr:['Tout afficher','Réduire'],ar:['عرض الكل','عرض أقل'],bn:['সব দেখুন','কম দেখুন'],pt:['Ver todos','Ver menos'],ur:['سب دکھائیں','کم دکھائیں'],id:['Tampilkan semua','Ciutkan'],de:['Alle anzeigen','Weniger anzeigen']};
+const MQ=matchMedia('(max-width:700px)'),HZN=14;
 function fitPreview(){document.querySelectorAll('#out section').forEach(sec=>{const g=sec.querySelector('.grid'),b=sec.querySelector('.more'),t=[...g.children];
-if(!COLL){b.hidden=true;t.forEach(x=>x.hidden=false);return}
-const lim=getComputedStyle(g).gridTemplateColumns.split(' ').length*PV_ROWS,open=OPEN.has(sec.dataset.s);
+if(!COLL){sec.classList.remove('hz');b.hidden=true;t.forEach(x=>x.hidden=false);return}
+const open=OPEN.has(sec.dataset.s),hz=MQ.matches&&!open;sec.classList.toggle('hz',hz);
+const lim=hz?HZN:getComputedStyle(g).gridTemplateColumns.split(' ').length*PV_ROWS;
 t.forEach((x,i)=>{x.hidden=!open&&i>=lim});b.hidden=t.length<=lim;b.setAttribute('aria-expanded',String(open));b.textContent=open?MORE[L][1]:MORE[L][0]+' '+t.length})}
+MQ.addEventListener&&MQ.addEventListener('change',()=>fitPreview());
 {let rz;addEventListener('resize',()=>{cancelAnimationFrame(rz);rz=requestAnimationFrame(fitPreview)})}
 const SK='natw:fav',RK='natw:rec',LS='natw:lang',RMAX=24;
 const $=s=>document.querySelector(s);
@@ -1009,7 +1085,7 @@ function opts(el,all,list,cur){el.innerHTML='<option value="">'+esc(all)+'</opti
 function fill(){opts($('#k'),T.ak,[...new Set(D.filter(r=>!S.c||r[1]===S.c).map(r=>r[2]))].map(v=>[v,ky(v)]).sort((a,b)=>a[1].localeCompare(b[1],L)),S.k)}
 function tile(r){const h=H[r[1]]||210,l=hs(r[0]),f=FAV.includes(r[6]),c=ky(r[2]),ak=S.v==='rt'?(RADU.has(r[6])?'listen':'watch'):'',act=ak?'<span class="c" style="display:block;font-weight:600;opacity:.95;margin-top:2px">▶ '+esc(XT[ak][L])+'</span>':'';
 return '<div class="tw" data-u="'+esc(r[6])+'"><button class="fv" type="button" aria-pressed="'+f+'" aria-label="'+esc((f?T.rm:T.af)+': '+r[0])+'" title="'+esc(f?T.rm:T.af)+'">'+STAR+'</button><a class="t" href="'+esc((CL[S.v]&&CL[S.v][r[6]])||r[6])+'" target="_blank" rel="noopener noreferrer" style="--h:'+h+';--l:calc(var(--tl) + '+(l%11)+'%)" title="'+esc(r[0]+', '+c+(r[5]==='Государственное'?', '+T.so:''))+'">'+'<span class="rg">'+esc(cn(r[1]))+'</span>'+publicationMark(r)+'<span class="lg">'+(LG[r[3]]||'')+'</span><span><span class="nw"><span class="n">'+esc(r[0])+'</span></span><span class="c" style="display:block">'+esc(c)+'</span>'+act+'</span></a></div>'}
-function upd(){document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===S.v)));$('#nf').textContent=FAV.length;Object.keys(CAT).forEach(k=>{const b=$('[data-v="'+k+'"] small');if(b)b.textContent=CS[k].size});$('#nr').textContent=REC.length;$('#clr').hidden=!(S.v==='rec'&&REC.length)}
+function upd(){fbU();document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===S.v)));$('#nf').textContent=FAV.length;Object.keys(CAT).forEach(k=>{const b=$('[data-v="'+k+'"] small');if(b)b.textContent=CS[k].size});$('#nr').textContent=REC.length;$('#clr').hidden=!(S.v==='rec'&&REC.length)}
 function render(){const q=nz(S.q.trim());COLL=!S.q&&!S.c&&!S.k&&!S.l&&!S.t&&!S.v&&S.g==='c';
 const base=S.v==='fav'?D.filter(r=>FAV.includes(r[6])):S.v==='rec'?REC.map(u=>U.get(u)):CS[S.v]?D.filter(r=>CS[S.v].has(r[6])):D;
 const rs=base.filter(r=>(!S.c||r[1]===S.c)&&(!S.k||r[2]===S.k)&&(!S.l||r[3]===S.l)&&(!S.t||r[4]===S.t)&&(!q||nz(r[0]+' '+r[2]+' '+ky(r[2])+' '+r[6].replace(/^https?:\/\//,'')).includes(q)));
@@ -1021,7 +1097,7 @@ $('#out').innerHTML=rs.length?[...g].filter(([,a])=>a.length).map(([n,a])=>'<sec
 $('#cnt').textContent=!S.q&&!S.c&&!S.k&&!S.l&&!S.t&&!S.v?'':base.length?fmt(T.sh,{a:rs.length,b:base.length}):fmt(T.fz,{a:0});
 $('#rs').hidden=!(S.q||S.c||S.k||S.l||S.t);
 document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.c||'')===S.c)));upd();fitPreview();sync()}
-function apply(){document.documentElement.lang=L;$('#lg').value=L;
+function apply(){nxL();document.documentElement.lang=L;$('#lg').value=L;
 {const s=fmt(T.sub,{n:D.length}),i=s.search(/[:：]/),e=$('#sub');e.textContent='';if(i<0)e.textContent=s;else{e.append(s.slice(0,i+1),document.createElement('br'),s.slice(i+1).trim())}}
 $('#q').placeholder=T.ph;$('#q').setAttribute('aria-label',T.ph);
 $('#sh').textContent=SHT[L][0];document.querySelectorAll('#totop,.sb-logo').forEach(b=>{b.setAttribute('aria-label',TOPT[L]);b.title=TOPT[L]});document.documentElement.dir=(L==='ar'||L==='ur')?'rtl':'ltr';
@@ -1048,6 +1124,48 @@ $('#rs').onclick=resetF;
 const goHome=()=>{Object.assign(S,{q:'',c:'',k:'',l:'',t:'',g:'c',v:''});$('#q').value='';$('#l').value='';$('#t').value='';fill();render();document.querySelectorAll('.bar .row').forEach(r=>{r.scrollLeft=0});if(document.activeElement&&document.activeElement.blur&&document.activeElement.id==='q')document.activeElement.blur();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 {const lg=document.querySelector('.hero .logo');lg.onclick=goHome;lg.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();goHome()}}}
 $('#tg').onclick=()=>{const d=th();document.documentElement.dataset.theme=d?'light':'dark';try{localStorage.setItem('natw:theme',d?'light':'dark')}catch(x){}$('#tg').textContent=d?T.dk:T.lt;sync()};
+/* ===== v12: мобильные улучшения (фильтры, список/плитки, быстрый переход) ===== */
+const FL={ru:'Фильтры',en:'Filters',zh:'筛选',hi:'फ़िल्टर',es:'Filtros',fr:'Filtres',ar:'تصفية',bn:'ফিল্টার',pt:'Filtros',ur:'فلٹر',id:'Filter',de:'Filter'};
+const VL={ru:['Плитки','Список'],en:['Tiles','List'],zh:['平铺','列表'],hi:['टाइल','सूची'],es:['Mosaico','Lista'],fr:['Tuiles','Liste'],ar:['بلاطات','قائمة'],bn:['টাইল','তালিকা'],pt:['Blocos','Lista'],ur:['ٹائلیں','فہرست'],id:['Kartu','Daftar'],de:['Kacheln','Liste']};
+const JL={ru:'Перейти',en:'Jump to',zh:'跳转',hi:'जाएँ',es:'Ir a',fr:'Aller à',ar:'انتقال',bn:'যান',pt:'Ir para',ur:'جائیں',id:'Loncat',de:'Springen'};
+const AL={ru:'Все',en:'All',zh:'全部',hi:'सभी',es:'Todos',fr:'Tous',ar:'الكل',bn:'সব',pt:'Todos',ur:'سب',id:'Semua',de:'Alle'};
+const SVG=(p)=>'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';
+const IC_G=SVG('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>');
+const IC_L=SVG('<path d="M9 6h12M9 12h12M9 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/>');
+const IC_F=SVG('<path d="M3 5h18l-7 8v6l-4-2v-4z"/>');
+const IC_J=SVG('<path d="M3 11l18-8-8 18-2-8z"/>');
+let VM='l';try{VM=localStorage.getItem('natw:view')==='g'?'g':'l'}catch(e){}
+const fb=document.createElement('button');fb.type='button';fb.id='fb';fb.className='fb';fb.setAttribute('aria-expanded','false');
+fb.innerHTML=IC_F+'<span class="ft"></span><b hidden></b>';
+const fbrk=document.createElement('i');fbrk.className='fbrk';
+{const hq=$('.hq');hq.insertBefore(fb,$('#k'));hq.insertBefore(fbrk,$('#k'))}
+fb.onclick=()=>{const o=document.documentElement.classList.toggle('fo');fb.setAttribute('aria-expanded',String(o))};
+function fbU(){const n=[S.c,S.k,S.l,S.t].filter(Boolean).length,b=fb.querySelector('b');b.textContent=n;b.hidden=!n}
+function vtU(){document.documentElement.classList.toggle('vl',VM==='l');const b=$('#vt');if(!b)return;
+const nm=VL[L][VM==='l'?0:1];b.innerHTML=(VM==='l'?IC_G:IC_L)+'<span>'+esc(nm)+'</span>';b.setAttribute('aria-label',nm);b.title=nm}
+$('#vt').onclick=()=>{VM=VM==='l'?'g':'l';try{localStorage.setItem('natw:view',VM)}catch(e){}vtU();fitPreview()};
+const qj=document.createElement('button');qj.type='button';qj.id='qj';qj.innerHTML=IC_J+'<span></span>';document.body.appendChild(qj);
+const qs=document.createElement('div');qs.id='qjs';qs.setAttribute('role','dialog');qs.setAttribute('aria-modal','true');
+qs.innerHTML='<div class="bk"></div><div class="pn"><div class="qh"><strong></strong><button type="button" class="qx" aria-label="×">×</button></div><div id="qbody"></div></div>';document.body.appendChild(qs);
+let qLt='';
+function qjBuild(){const secs=[...document.querySelectorAll('#out section')],cm=new Map();
+secs.forEach(sec=>sec.querySelectorAll('.tw').forEach(tw=>{const r=U.get(tw.dataset.u);if(!r)return;if(!cm.has(r[2]))cm.set(r[2],{l:ky(r[2]),s:sec.dataset.s,u:tw.dataset.u})}));
+const cs=[...cm.values()].sort((a,b)=>a.l.localeCompare(b.l,L)),lt=x=>x.l.charAt(0).toLocaleUpperCase(L),ls=[...new Set(cs.map(lt))];
+if(qLt&&!ls.includes(qLt))qLt='';
+let h='';
+if(secs.length>1)h+='<div class="qc">'+secs.map(sec=>'<button type="button" class="qb" data-s="'+esc(sec.dataset.s)+'">'+esc(sec.querySelector('h2').firstChild.textContent)+' <small>'+esc(sec.querySelector('h2 small').textContent)+'</small></button>').join('')+'</div>';
+if(ls.length>1)h+='<div class="ql"><button type="button" class="qb'+(qLt?'':' on')+'" data-lt="">'+esc(AL[L])+'</button>'+ls.map(x=>'<button type="button" class="qb'+(qLt===x?' on':'')+'" data-lt="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div>';
+h+='<div class="qc">'+cs.filter(x=>!qLt||lt(x)===qLt).map(x=>'<button type="button" class="qb" data-s="'+esc(x.s)+'" data-u="'+esc(x.u)+'">'+esc(x.l)+'</button>').join('')+'</div>';
+$('#qbody').innerHTML=h}
+function qjOpen(){qLt='';qjBuild();qs.classList.add('on');document.documentElement.classList.add('qjo');qs.querySelector('.qx').focus()}
+function qjClose(){qs.classList.remove('on');document.documentElement.classList.remove('qjo')}
+function qjGo(k,u){qjClose();const sec=[...document.querySelectorAll('#out section')].find(x=>x.dataset.s===k);if(!sec)return;
+let t=sec;if(u){if(COLL&&!OPEN.has(k)){OPEN.add(k);fitPreview()}t=[...sec.querySelectorAll('.tw')].find(x=>x.dataset.u===u)||sec}
+setTimeout(()=>{t.scrollIntoView({block:u?'center':'start',behavior:'smooth'});if(u){t.classList.add('qjh');setTimeout(()=>t.classList.remove('qjh'),1800)}},80)}
+qj.onclick=qjOpen;qs.querySelector('.bk').onclick=qjClose;qs.querySelector('.qx').onclick=()=>{qjClose();qj.focus()};
+qs.onclick=e=>{const b=e.target.closest('.qb');if(!b)return;if(b.dataset.lt!==undefined){qLt=b.dataset.lt;qjBuild();return}qjGo(b.dataset.s,b.dataset.u)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&qs.classList.contains('on')){qjClose();qj.focus()}});
+function nxL(){fb.querySelector('.ft').textContent=FL[L];fb.setAttribute('aria-label',FL[L]);vtU();qj.querySelector('span').textContent=JL[L];qj.setAttribute('aria-label',JL[L]);qs.querySelector('strong').textContent=JL[L];if(qs.classList.contains('on'))qjBuild()}
 {const P=new URLSearchParams(location.search),lp=P.get('lang');setL(lp&&TX[lp]?lp:pick());
 S.q=P.get('q')||'';$('#q').value=S.q;['c','k','l','t'].forEach(f=>{const p=P.get(f);if(p)S[f]=dec(f,p)});
 const v=P.get('v');if(CAT[v])S.v=v}
