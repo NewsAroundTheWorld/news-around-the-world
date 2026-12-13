@@ -1,0 +1,186 @@
+﻿№;Издание;Страна;Сайт;Что нужно;Имя файла для логотипа;Готово (да)
+1;Die Presse;Австрия;https://www.diepresse.com;нет логотипа;www.diepresse.com.png;да
+2;Infobae;Аргентина;https://www.infobae.com;нет логотипа;www.infobae.com.png;да
+3;The Daily Star;Бангладеш;https://www.thedailystar.net;нет логотипа;www.thedailystar.net.png;да
+4;O Estado de S. Paulo;Бразилия;https://www.estadao.com.br;нет логотипа;www.estadao.com.br.png;да
+5;O Globo;Бразилия;https://oglobo.globo.com;нет логотипа;oglobo.globo.com.png;да
+6;Daily Mail;Великобритания;https://www.dailymail.co.uk;нет логотипа;www.dailymail.co.uk.png;да
+7;Evening Standard;Великобритания;https://www.standard.co.uk;нет логотипа;www.standard.co.uk.png;да
+8;Financial Times;Великобритания;https://www.ft.com;нет логотипа;www.ft.com.png;да
+9;The Economist;Великобритания;https://www.economist.com;нет логотипа;www.economist.com.png;да
+10;The Independent;Великобритания;https://www.independent.co.uk;нет логотипа;www.independent.co.uk.png;да
+11;The Sun;Великобритания;https://www.thesun.co.uk;нет логотипа;www.thesun.co.uk.png;да
+12;The Telegraph;Великобритания;https://www.telegraph.co.uk;нет логотипа;www.telegraph.co.uk.png;да
+13;The Times;Великобритания;https://www.thetimes.com;нет логотипа;www.thetimes.com.png;да
+14;VnExpress;Вьетнам;https://vnexpress.net;нет логотипа;vnexpress.net.png;да
+15;Bild;Германия;https://www.bild.de;нет логотипа;www.bild.de.png;да
+16;Die Welt;Германия;https://www.welt.de;нет логотипа;www.welt.de.png;да
+17;Die Zeit;Германия;https://www.zeit.de;нет логотипа;www.zeit.de.png;да
+18;Frankfurter Allgemeine (FAZ);Германия;https://www.faz.net;нет логотипа;www.faz.net.png;да
+19;Handelsblatt;Германия;https://www.handelsblatt.com;нет логотипа;www.handelsblatt.com.png;да
+20;Süddeutsche Zeitung;Германия;https://www.sueddeutsche.de;нет логотипа;www.sueddeutsche.de.png;да
+21;South China Morning Post (SCMP);Гонконг;https://www.scmp.com;нет логотипа;www.scmp.com.png;
+22;Kathimerini;Греция;https://www.ekathimerini.com;нет логотипа;www.ekathimerini.com.png;
+23;Haaretz;Израиль;https://www.haaretz.com;нет логотипа;www.haaretz.com.png;
+24;The Jerusalem Post;Израиль;https://www.jpost.com;нет логотипа;www.jpost.com.png;
+25;The Times of Israel;Израиль;https://www.timesofisrael.com;нет логотипа;www.timesofisrael.com.png;
+26;Hindustan Times;Индия;https://www.hindustantimes.com;нет логотипа;www.hindustantimes.com.png;
+27;NDTV;Индия;https://www.ndtv.com;нет логотипа;www.ndtv.com.png;
+28;The Hindu;Индия;https://www.thehindu.com;нет логотипа;www.thehindu.com.png;
+29;The Indian Express;Индия;https://indianexpress.com;нет логотипа;indianexpress.com.png;
+30;The Times of India;Индия;https://timesofindia.indiatimes.com;нет логотипа;timesofindia.indiatimes.com.png;
+31;Kompas;Индонезия;https://www.kompas.com;нет логотипа;www.kompas.com.png;
+32;The Jakarta Post;Индонезия;https://www.thejakartapost.com;нет логотипа;www.thejakartapost.com.png;
+33;ABC;Испания;https://www.abc.es;нет логотипа;www.abc.es.png;
+34;El Confidencial;Испания;https://www.elconfidencial.com;нет логотипа;www.elconfidencial.com.png;
+35;El Mundo;Испания;https://www.elmundo.es;нет логотипа;www.elmundo.es.png;
+36;La Vanguardia;Испания;https://www.lavanguardia.com;нет логотипа;www.lavanguardia.com.png;
+37;Marca;Испания;https://www.marca.com;нет логотипа;www.marca.com.png;
+38;Il Sole 24 Ore;Италия;https://www.ilsole24ore.com;нет логотипа;www.ilsole24ore.com.png;
+39;La Gazzetta dello Sport;Италия;https://www.gazzetta.it;нет логотипа;www.gazzetta.it.png;
+40;La Repubblica;Италия;https://www.repubblica.it;нет логотипа;www.repubblica.it.png;
+41;La Stampa;Италия;https://www.lastampa.it;нет логотипа;www.lastampa.it.png;
+42;CBC News;Канада;https://www.cbc.ca/news;нет логотипа;www.cbc.ca.png;
+43;La Presse;Канада;https://www.lapresse.ca;нет логотипа;www.lapresse.ca.png;
+44;National Post;Канада;https://nationalpost.com;нет логотипа;nationalpost.com.png;
+45;The Globe and Mail;Канада;https://www.theglobeandmail.com;нет логотипа;www.theglobeandmail.com.png;
+46;Toronto Star;Канада;https://www.thestar.com;нет логотипа;www.thestar.com.png;
+47;El Tiempo;Колумбия;https://www.eltiempo.com;нет логотипа;www.eltiempo.com.png;
+48;El Universal;Мексика;https://www.eluniversal.com.mx;нет логотипа;www.eluniversal.com.mx.png;
+49;Reforma;Мексика;https://www.reforma.com;нет логотипа;www.reforma.com.png;
+50;The Kathmandu Post;Непал;https://kathmandupost.com;нет логотипа;kathmandupost.com.png;
+51;De Telegraaf;Нидерланды;https://www.telegraaf.nl;нет логотипа;www.telegraaf.nl.png;
+52;NRC;Нидерланды;https://www.nrc.nl;нет логотипа;www.nrc.nl.png;
+53;Aftenposten;Норвегия;https://www.aftenposten.no;нет логотипа;www.aftenposten.no.png;
+54;Gulf News;ОАЭ;https://gulfnews.com;нет логотипа;gulfnews.com.png;
+55;Khaleej Times;ОАЭ;https://www.khaleejtimes.com;нет логотипа;www.khaleejtimes.com.png;
+56;Dawn;Пакистан;https://www.dawn.com;нет логотипа;www.dawn.com.png;
+57;The News International;Пакистан;https://www.thenews.com.pk;нет логотипа;www.thenews.com.pk.png;
+58;Военное.РФ;Россия;https://военное.рф/;нет логотипа;военное.рф.png;
+59;Al Arabiya;Саудовская Аравия;https://www.alarabiya.net;нет логотипа;www.alarabiya.net.png;
+60;Arab News;Саудовская Аравия;https://www.arabnews.com;нет логотипа;www.arabnews.com.png;
+61;Asharq Al-Awsat;Саудовская Аравия;https://aawsat.com;нет логотипа;aawsat.com.png;
+62;The Straits Times;Сингапур;https://www.straitstimes.com;нет логотипа;www.straitstimes.com.png;
+63;Bangkok Post;Таиланд;https://www.bangkokpost.com;нет логотипа;www.bangkokpost.com.png;
+64;Focus Taiwan (CNA);Тайвань;https://focustaiwan.tw;нет логотипа;focustaiwan.tw.png;
+65;Taipei Times;Тайвань;https://www.taipeitimes.com;нет логотипа;www.taipeitimes.com.png;
+66;Anadolu Agency;Турция;https://www.aa.com.tr;нет логотипа;www.aa.com.tr.png;
+67;Daily Sabah;Турция;https://www.dailysabah.com;нет логотипа;www.dailysabah.com.png;
+68;Hürriyet;Турция;https://www.hurriyet.com.tr;нет логотипа;www.hurriyet.com.tr.png;
+69;The Kyiv Independent;Украина;https://kyivindependent.com;нет логотипа;kyivindependent.com.png;
+70;Philippine Daily Inquirer;Филиппины;https://www.inquirer.net;нет логотипа;www.inquirer.net.png;
+71;Rappler;Филиппины;https://www.rappler.com;нет логотипа;www.rappler.com.png;
+72;Le Figaro;Франция;https://www.lefigaro.fr;нет логотипа;www.lefigaro.fr.png;
+73;Le Parisien;Франция;https://www.leparisien.fr;нет логотипа;www.leparisien.fr.png;
+74;Les Echos;Франция;https://www.lesechos.fr;нет логотипа;www.lesechos.fr.png;
+75;Libération;Франция;https://www.liberation.fr;нет логотипа;www.liberation.fr.png;
+76;Ouest-France;Франция;https://www.ouest-france.fr;нет логотипа;www.ouest-france.fr.png;
+77;El Mercurio (Emol);Чили;https://www.emol.com;нет логотипа;www.emol.com.png;
+78;JoongAng Ilbo;Южная Корея;https://www.joongang.co.kr;нет логотипа;www.joongang.co.kr.png;
+79;The Chosun Ilbo;Южная Корея;https://www.chosun.com;нет логотипа;www.chosun.com.png;
+80;The Korea Herald;Южная Корея;https://www.koreaherald.com;нет логотипа;www.koreaherald.com.png;
+81;Yonhap News;Южная Корея;https://en.yna.co.kr;нет логотипа;en.yna.co.kr.png;
+82;Asahi Shimbun;Япония;https://www.asahi.com;нет логотипа;www.asahi.com.png;
+83;Mainichi;Япония;https://mainichi.jp;нет логотипа;mainichi.jp.png;
+84;Nikkei Asia;Япония;https://asia.nikkei.com;нет логотипа;asia.nikkei.com.png;
+85;The Japan Times;Япония;https://www.japantimes.co.jp;нет логотипа;www.japantimes.co.jp.png;
+86;The Yomiuri Shimbun;Япония;https://www.yomiuri.co.jp;нет логотипа;www.yomiuri.co.jp.png;
+87;Ennahar;Алжир;https://www.ennaharonline.com/;низкое качество (~31 px);www.ennaharonline.com.png;
+88;Jornal de Angola;Ангола;https://www.jornaldeangola.ao/;низкое качество (~195 px);www.jornaldeangola.ao.png;
+89;Radio Isanganiro;Бурунди;https://isanganiro.org/;низкое качество (~128 px);isanganiro.org.png;
+90;Efecto Cocuyo;Венесуэла;https://efectococuyo.com;низкое качество (~22 px);efectococuyo.com.png;
+91;Demerara Waves;Гайана;https://demerarawaves.com;низкое качество (~64 px);demerarawaves.com.png;
+92;News Room;Гайана;https://newsroom.gy;низкое качество (~32 px);newsroom.gy.png;
+93;Citi Newsroom;Гана;https://www.citinewsroom.com;низкое качество (~28 px);www.citinewsroom.com.png;
+94;Daily Graphic;Гана;https://www.graphic.com.gh/;низкое качество (~16 px);www.graphic.com.gh.png;
+95;Ghana News Agency;Гана;https://gna.org.gh/;низкое качество (~147 px);gna.org.gh.png;
+96;Ghanaian Times;Гана;https://ghanaiantimes.com.gh/;низкое качество (~32 px);ghanaiantimes.com.gh.png;
+97;MyJoyOnline;Гана;https://www.myjoyonline.com/;низкое качество (~32 px);www.myjoyonline.com.png;
+98;Guineematin;Гвинея;https://guineematin.com;низкое качество (~32 px);guineematin.com.png;
+99;Guinéenews;Гвинея;https://guineenews.org/;низкое качество (~32 px);guineenews.org.png;
+100;ANG;Гвинея-Бисау;https://ang.gw/;низкое качество (~32 px);ang.gw.png;
+101;Actualite.cd;Демократическая Республика Конго;https://actualite.cd/;низкое качество (~80 px);actualite.cd.png;
+102;Radio Okapi;Демократическая Республика Конго;https://www.radiookapi.net/;низкое качество (~48 px);www.radiookapi.net.png;
+103;La Nation;Джибути;https://www.lanation.dj;низкое качество (~109 px);www.lanation.dj.png;
+104;Al-Ahram;Египет;https://gate.ahram.org.eg/;низкое качество (~173 px);gate.ahram.org.eg.png;
+105;Daily News Egypt;Египет;https://dailynewsegypt.com/;низкое качество (~122 px);dailynewsegypt.com.png;
+106;Sahara Press Service;Западная Сахара;https://www.spsrasd.info/ar;низкое качество (~48 px);www.spsrasd.info.png;
+107;Équipe Média;Западная Сахара;https://www.emsahara.org/en/;низкое качество (~120 px);www.emsahara.org.png;
+108;The Herald;Зимбабве;https://www.heraldonline.co.zw/;низкое качество (~31 px);www.heraldonline.co.zw.png;
+109;Expresso das Ilhas;Кабо-Верде;https://expressodasilhas.cv/;низкое качество (~46 px);expressodasilhas.cv.png;
+110;Inforpress;Кабо-Верде;https://inforpress.cv;низкое качество (~32 px);inforpress.cv.png;
+111;Cameroon Tribune;Камерун;https://cameroon-tribune.cm/;низкое качество (~32 px);cameroon-tribune.cm.png;
+112;Business Daily;Кения;https://www.businessdailyafrica.com;низкое качество (~32 px);www.businessdailyafrica.com.png;
+113;Capital FM;Кения;https://capitalfm.africa/;низкое качество (~102 px);capitalfm.africa.png;
+114;Citizen Digital;Кения;https://citizen.digital/;низкое качество (~32 px);citizen.digital.png;
+115;The Star;Кения;https://www.the-star.co.ke;низкое качество (~48 px);www.the-star.co.ke.png;
+116;Economic Daily (经济日报);Китай;http://www.ce.cn/;низкое качество (~16 px);www.ce.cn.png;
+117;Jiemian (界面新闻);Китай;https://www.jiemian.com/;низкое качество (~16 px);www.jiemian.com.png;
+118;Jiemian — English;Китай;https://en.jiemian.com/;низкое качество (~16 px);en.jiemian.com.png;
+119;Southern Weekly (南方周末);Китай;https://www.infzm.com/;низкое качество (~29 px);www.infzm.com.png;
+120;The Beijing News (新京报);Китай;https://www.bjnews.com.cn/;низкое качество (~20 px);www.bjnews.com.cn.png;
+121;El Espectador;Колумбия;https://www.elespectador.com;низкое качество (~93 px);www.elespectador.com.png;
+122;El Heraldo;Колумбия;https://www.elheraldo.co;низкое качество (~48 px);www.elheraldo.co.png;
+123;La República;Колумбия;https://www.larepublica.co;низкое качество (~32 px);www.larepublica.co.png;
+124;Noticias Caracol;Колумбия;https://www.noticiascaracol.com;низкое качество (~32 px);www.noticiascaracol.com.png;
+125;Agence Ivoirienne de Presse;Кот-д’Ивуар;https://www.aip.ci;низкое качество (~128 px);www.aip.ci.png;
+126;Fraternité Matin;Кот-д’Ивуар;https://www.fratmat.info;низкое качество (~32 px);www.fratmat.info.png;
+127;FrontPage Africa;Либерия;https://frontpageafricaonline.com/;низкое качество (~128 px);frontpageafricaonline.com.png;
+128;L’Express;Маврикий;https://lexpress.mu/;низкое качество (~111 px);lexpress.mu.png;
+129;Nyasa Times;Малави;https://www.nyasatimes.com/;низкое качество (~32 px);www.nyasatimes.com.png;
+130;The Nation;Малави;https://mwnation.com;низкое качество (~150 px);mwnation.com.png;
+131;The Times Group;Малави;https://times.mw;низкое качество (~32 px);times.mw.png;
+132;L’Essor;Мали;https://lessor.ml/;низкое качество (~32 px);lessor.ml.png;
+133;L’Économiste;Марокко;https://www.leconomiste.com;низкое качество (~12 px);www.leconomiste.com.png;
+134;Morocco World News;Марокко;https://www.moroccoworldnews.com/;низкое качество (~32 px);www.moroccoworldnews.com.png;
+135;Notícias;Мозамбик;https://www.jornalnoticias.co.mz;низкое качество (~31 px);www.jornalnoticias.co.mz.png;
+136;O País;Мозамбик;https://opais.co.mz;низкое качество (~30 px);opais.co.mz.png;
+137;Namibian Sun;Намибия;https://www.namibiansun.com;низкое качество (~96 px);www.namibiansun.com.png;
+138;The Namibian;Намибия;https://namibian.com.na/;низкое качество (~31 px);namibian.com.na.png;
+139;Agence Nigérienne de Presse;Нигер;https://anp.ne/;низкое качество (~102 px);anp.ne.png;
+140;Le Sahel;Нигер;https://www.lesahel.org;низкое качество (~28 px);www.lesahel.org.png;
+141;Channels Television;Нигерия;https://www.channelstv.com;низкое качество (~83 px);www.channelstv.com.png;
+142;Premium Times;Нигерия;https://www.premiumtimesng.com/;низкое качество (~32 px);www.premiumtimesng.com.png;
+143;The Punch;Нигерия;https://punchng.com/;низкое качество (~32 px);punchng.com.png;
+144;ThisDay;Нигерия;https://www.thisdaylive.com;низкое качество (~32 px);www.thisdaylive.com.png;
+145;Africanews;Панафриканские (несколько стран);https://www.africanews.com/;низкое качество (~32 px);www.africanews.com.png;
+146;EMTV;Папуа — Новая Гвинея;https://emtv.com.pg;низкое качество (~32 px);emtv.com.pg.png;
+147;La República;Перу;https://larepublica.pe;низкое качество (~31 px);larepublica.pe.png;
+148;RPP Noticias;Перу;https://rpp.pe;низкое качество (~32 px);rpp.pe.png;
+149;Ведомости;Россия;https://www.vedomosti.ru/;низкое качество (~32 px);www.vedomosti.ru.png;
+150;Комсомольская правда;Россия;https://www.kp.ru/;низкое качество (~14 px);www.kp.ru.png;
+151;Медиазона;Россия;https://zona.media/;низкое качество (~21 px);zona.media.png;
+152;Московский комсомолец;Россия;https://www.mk.ru/;низкое качество (~16 px);www.mk.ru.png;
+153;НТВ;Россия;https://www.ntv.ru/;низкое качество (~32 px);www.ntv.ru.png;
+154;Фонтанка.ру;Россия;https://www.fontanka.ru/;низкое качество (~16 px);www.fontanka.ru.png;
+155;Чемпионат;Россия;https://www.championat.com/;низкое качество (~48 px);www.championat.com.png;
+156;KT Press;Руанда;https://www.ktpress.rw/;низкое качество (~74 px);www.ktpress.rw.png;
+157;Los Angeles Times;США;https://www.latimes.com;низкое качество (~28 px);www.latimes.com.png;
+158;The Christian Science Monitor;США;https://www.csmonitor.com;низкое качество (~31 px);www.csmonitor.com.png;
+159;Téla Nón;Сан-Томе и Принсипи;https://www.telanon.info;низкое качество (~32 px);www.telanon.info.png;
+160;Seychelles Broadcasting Corporation;Сейшельские Острова;https://www.sbc.sc/;низкое качество (~150 px);www.sbc.sc.png;
+161;Seychelles Nation;Сейшельские Острова;https://nation.sc/;низкое качество (~16 px);nation.sc.png;
+162;Solomon Star;Соломоновы Острова;https://www.solomonstarnews.com;низкое качество (~68 px);www.solomonstarnews.com.png;
+163;Hiiraan Online;Сомали;https://www.hiiraan.com;низкое качество (~50 px);www.hiiraan.com.png;
+164;Politico;Сьерра-Леоне;https://politicosl.com/;низкое качество (~16 px);politicosl.com.png;
+165;Таджикский медуниверситет;Таджикистан;https://www.tajmedun.tj/ru/;низкое качество (~190 px);www.tajmedun.tj.png;
+166;The Citizen;Танзания;https://www.thecitizen.co.tz/tanzania;низкое качество (~32 px);www.thecitizen.co.tz.png;
+167;Matangi Tonga;Тонга;https://matangitonga.to;низкое качество (~32 px);matangitonga.to.png;
+168;Assabah News;Тунис;https://www.assabahnews.tn/ar/;низкое качество (~25 px);www.assabahnews.tn.png;
+169;Daily Monitor;Уганда;https://www.monitor.co.ug/uganda;низкое качество (~29 px);www.monitor.co.ug.png;
+170;FBC News;Фиджи;https://www.fbcnews.com.fj;низкое качество (~57 px);www.fbcnews.com.fj.png;
+171;Fiji Sun;Фиджи;https://fijisun.com.fj;низкое качество (~30 px);fijisun.com.fj.png;
+172;Radio Ndeke Luka;Центральноафриканская Республика;https://www.radiondekeluka.org;низкое качество (~150 px);www.radiondekeluka.org.png;
+173;Diario Financiero;Чили;https://www.df.cl;низкое качество (~48 px);www.df.cl.png;
+174;El Mostrador;Чили;https://www.elmostrador.cl;низкое качество (~166 px);www.elmostrador.cl.png;
+175;El Universo;Эквадор;https://www.eluniverso.com;низкое качество (~48 px);www.eluniverso.com.png;
+176;Expreso;Эквадор;https://www.expreso.ec;низкое качество (~28 px);www.expreso.ec.png;
+177;AhoraEG;Экваториальная Гвинея;https://ahoraeg.com/;низкое качество (~75 px);ahoraeg.com.png;
+178;Shabait;Эритрея;https://shabait.com/;низкое качество (~32 px);shabait.com.png;
+179;Times of Eswatini;Эсватини;https://times.co.sz/;низкое качество (~26 px);times.co.sz.png;
+180;Addis Fortune;Эфиопия;https://addisfortune.news;низкое качество (~93 px);addisfortune.news.png;
+181;Capital;Эфиопия;https://capitalethiopia.com/;низкое качество (~31 px);capitalethiopia.com.png;
+182;News24;ЮАР;https://www.news24.com;низкое качество (~64 px);www.news24.com.png;
+183;SABC News;ЮАР;https://www.sabcnews.com;низкое качество (~57 px);www.sabcnews.com.png;
+184;Eye Radio;Южный Судан;https://eyeradio.org/;низкое качество (~32 px);eyeradio.org.png;
+185;Radio Tamazuj;Южный Судан;https://www.radiotamazuj.org/en;низкое качество (~50 px);www.radiotamazuj.org.png;
