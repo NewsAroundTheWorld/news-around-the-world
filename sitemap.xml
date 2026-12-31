@@ -1,19 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://newsaroundtheworld.org/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://newsaroundtheworld.org/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://newsaroundtheworld.org/hi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://newsaroundtheworld.org/id"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://newsaroundtheworld.org/es"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://newsaroundtheworld.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://newsaroundtheworld.org/"/>
+  </url>
+  <url>
+    <loc>https://newsaroundtheworld.org/hi</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://newsaroundtheworld.org/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://newsaroundtheworld.org/hi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://newsaroundtheworld.org/id"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://newsaroundtheworld.org/es"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://newsaroundtheworld.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://newsaroundtheworld.org/"/>
+  </url>
+  <url>
+    <loc>https://newsaroundtheworld.org/id</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://newsaroundtheworld.org/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://newsaroundtheworld.org/hi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://newsaroundtheworld.org/id"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://newsaroundtheworld.org/es"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://newsaroundtheworld.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://newsaroundtheworld.org/"/>
+  </url>
+  <url>
+    <loc>https://newsaroundtheworld.org/es</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://newsaroundtheworld.org/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://newsaroundtheworld.org/hi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://newsaroundtheworld.org/id"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://newsaroundtheworld.org/es"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://newsaroundtheworld.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://newsaroundtheworld.org/"/>
+  </url>
+  <url>
+    <loc>https://newsaroundtheworld.org/ru</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://newsaroundtheworld.org/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://newsaroundtheworld.org/hi"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://newsaroundtheworld.org/id"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://newsaroundtheworld.org/es"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://newsaroundtheworld.org/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://newsaroundtheworld.org/"/>
   </url>
   <url>
     <loc>https://newsaroundtheworld.org/about.html</loc>
     <lastmod>2026-12-28</lastmod>
-    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://newsaroundtheworld.org/privacy.html</loc>
     <lastmod>2026-12-28</lastmod>
-    <priority>0.3</priority>
   </url>
 </urlset>
